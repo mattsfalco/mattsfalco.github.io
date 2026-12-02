@@ -4,7 +4,7 @@
   "bio": "",
   "url": "https://github.com/mattsfalco",
   "avatar_url": "https://avatars.githubusercontent.com/u/5975457?v=4",
-  "public_repos": 6,
+  "public_repos": 7,
   "followers": 3,
   "repos": [
     {
@@ -35,6 +35,16 @@
       ]
     },
     {
+      "name": "fann",
+      "description": "A home assistant custom integration for the Fann EkoTreat Wifi.",
+      "url": "https://github.com/mattsfalco/fann",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-02T07:39:46Z",
+      "topics": []
+    },
+    {
       "name": "Falco-Wedding",
       "description": "Content for the day of our wedding.",
       "url": "https://github.com/mattsfalco/Falco-Wedding",
@@ -45,5 +55,5 @@
       "topics": []
     }
   ],
-  "_fetched_at": "2026-12-01T13:53:50.737Z"
+  "_fetched_at": "2026-12-02T19:48:49.640Z"
 }
