@@ -8,6 +8,27 @@
   "followers": 3,
   "repos": [
     {
+      "name": "srv-atervinning",
+      "description": "Pickup schedule, sensors and dashboard cards for SRV återvinning in Botkyrka, Haninge, Huddinge, Nynäshamn and Salem",
+      "url": "https://github.com/mattsfalco/srv-atervinning",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-12-11T12:43:15Z",
+      "topics": [
+        "atervinning",
+        "emptying",
+        "hacs",
+        "home-assistant",
+        "home-assistant-integration",
+        "sludge",
+        "srv",
+        "stockholm",
+        "trash",
+        "waste-collection"
+      ]
+    },
+    {
       "name": "mattsfalco.github.io",
       "description": "Generated from Linkedin and Gravatar",
       "url": "https://github.com/mattsfalco/mattsfalco.github.io",
@@ -16,23 +37,6 @@
       "forks": 0,
       "updated_at": "2026-11-12T06:28:58Z",
       "topics": []
-    },
-    {
-      "name": "srv-atervinning",
-      "description": "SRV Container Schedule",
-      "url": "https://github.com/mattsfalco/srv-atervinning",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "updated_at": "2023-03-22T20:23:53Z",
-      "topics": [
-        "atervinning",
-        "emptying",
-        "sludge",
-        "srv",
-        "stockholm",
-        "trash"
-      ]
     },
     {
       "name": "fann",
@@ -61,5 +65,5 @@
       "topics": []
     }
   ],
-  "_fetched_at": "2026-12-10T12:40:00.275Z"
+  "_fetched_at": "2026-12-11T13:20:50.650Z"
 }
