@@ -45,13 +45,17 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-04T10:23:54Z",
+      "updated_at": "2026-12-16T14:55:23Z",
       "topics": [
         "ekotreat",
         "fann",
+        "fann-va",
         "hacs",
         "home-assistant",
-        "integration"
+        "integration",
+        "norway",
+        "sweden",
+        "wastewater"
       ]
     },
     {
@@ -65,5 +69,5 @@
       "topics": []
     }
   ],
-  "_fetched_at": "2026-12-16T10:51:39.825Z"
+  "_fetched_at": "2026-12-17T04:24:41.739Z"
 }
