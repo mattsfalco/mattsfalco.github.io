@@ -4,7 +4,7 @@
   "bio": "",
   "url": "https://github.com/mattsfalco",
   "avatar_url": "https://avatars.githubusercontent.com/u/5975457?v=4",
-  "public_repos": 7,
+  "public_repos": 9,
   "followers": 3,
   "repos": [
     {
@@ -39,6 +39,24 @@
       "topics": []
     },
     {
+      "name": "vivab",
+      "description": "Pickup schedule, sensors and dashboard cards for Vivab återvinning in Falkenberg and Varberg",
+      "url": "https://github.com/mattsfalco/vivab",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-23T21:48:43Z",
+      "topics": [
+        "falkenberg",
+        "hacs",
+        "home-assistant",
+        "homeassistant-integration",
+        "varberg",
+        "vivab",
+        "waste-collection"
+      ]
+    },
+    {
       "name": "fann",
       "description": "Home Assistant integration for FANN wastewater treatment units with WiFi (fannconfig.se)",
       "url": "https://github.com/mattsfalco/fann",
@@ -69,5 +87,5 @@
       "topics": []
     }
   ],
-  "_fetched_at": "2026-12-23T04:33:16.426Z"
+  "_fetched_at": "2026-12-24T04:39:52.681Z"
 }
